@@ -65,7 +65,7 @@ Giữa dòng sông Tiền rộng lớn, hình ảnh Cầu Mỹ Thuận vẫn lu�
 
     </span>
     `,
-    img: "./img/CauMyThuan3.png"
+    img: "CauMyThuan.png"
 },
 
 {
@@ -370,7 +370,7 @@ Giữa nhịp sống hiện đại, “Vương quốc đỏ” vẫn tồn tại
     Điểm đặc biệt của Somo Farm chính là mô hình du lịch sinh thái kết hợp nông trại hiện đại nhưng vẫn giữ được nét mộc mạc của miền Tây. Không gian nơi đây được bao phủ bởi cây xanh, vườn trái cây và những khu vực canh tác nông nghiệp tạo cảm giác gần gũi với thiên nhiên.
 Khác với nhiều khu du lịch chỉ tập trung check-in, Somo Farm hướng đến trải nghiệm thực tế, giúp du khách vừa thư giãn vừa hiểu thêm về đời sống và văn hóa miền sông nước.<br><br>
 
-<img class="content-body-img" src="img/Somofarm2.png" alt="Somo Farm Cửu Long"><br>
+<img class="content-body-img" src="./img/Somofarm2.png" alt="Somo Farm Cửu Long"><br>
 
     <b>Thiết kế lấy cảm hứng từ làng gạch Mang Thít</b><br>
     Một điểm gây ấn tượng mạnh với du khách là kiến trúc của khu du lịch mang nét đặc trưng của Làng gạch gốm Mang Thít. Những gam màu đỏ gạch, các công trình mang phong cách lò nung truyền thống cùng chất liệu mộc mạc tạo nên vẻ đẹp vừa hiện đại vừa đậm chất văn hóa địa phương.
@@ -380,7 +380,7 @@ Chính sự kết hợp này đã giúp Somo Farm trở nên khác biệt, vừa
    Đến Somo Farm, du khách có cơ hội tham gia nhiều hoạt động dân dã đậm chất miền Tây như tham quan vườn trái cây, trồng rau, bắt cá hay chăm sóc cây trồng. Những trải nghiệm tưởng chừng đơn giản lại mang đến cảm giác rất thư giãn và thú vị, đặc biệt với những người quen nhịp sống thành phố.
 Đây cũng là dịp để nhiều bạn trẻ hiểu hơn về cuộc sống lao động và văn hóa nông nghiệp của người dân miền Tây Nam Bộ.<br><br>
 
-<img class="content-body-img" src="img/Somofarm3.png" alt="Somo Farm Cửu Long"><br>
+<img class="content-body-img" src="./img/Somofarm3.png" alt="Somo Farm Cửu Long"><br>
 
     <b>Tự tay làm bánh dân gian và nấu món miền Tây</b><br>
     Không chỉ tham quan, du khách còn có thể trực tiếp tham gia làm các loại bánh dân gian truyền thống hay chế biến món ăn miền Tây cùng người dân địa phương. Từ công đoạn chuẩn bị nguyên liệu đến khi hoàn thành món ăn đều mang lại cảm giác gần gũi và vui vẻ.
@@ -389,7 +389,7 @@ Những món ăn dân dã được làm ngay tại chỗ không chỉ ngon mà c
     <b>Không gian vui chơi ngoài trời xanh mát</b><br>
 Ngoài các hoạt động trải nghiệm nông nghiệp, Somo Farm còn có nhiều hoạt động giải trí ngoài trời như chèo thuyền, đi dạo giữa vườn cây hay tham gia các trò chơi dân gian. Không gian rộng rãi và nhiều cây xanh giúp nơi đây trở thành điểm nghỉ dưỡng lý tưởng cho gia đình, nhóm bạn hoặc những ai muốn tìm nơi thư giãn cuối tuần.<br><br>
 
-<img class="content-body-img" src="img/Somofarm4.png" alt="Somo Farm Cửu Long"><br>
+<img class="content-body-img" src="./img/Somofarm4.png" alt="Somo Farm Cửu Long"><br>
 
 <b>Giá trị và ý nghĩa của Somo Farm Cửu Long</b><br>
 Không chỉ là một khu du lịch sinh thái đơn thuần, Somo Farm còn góp phần quảng bá văn hóa miền Tây và hình ảnh du lịch của tỉnh Vĩnh Long. Đây là một trong những điểm du lịch chính thức nổi bật của địa phương, kết hợp hài hòa giữa nghỉ dưỡng, trải nghiệm nông nghiệp và bảo tồn giá trị văn hóa truyền thống.
@@ -398,7 +398,7 @@ Chính sự gần gũi với thiên nhiên, không khí yên bình cùng các ho
     </span>
     `,
 
-    img: "img/Somofarm.png"
+    img: "./img/Somofarm.png"
 },
 
 {
@@ -421,12 +421,12 @@ Chính sự gần gũi với thiên nhiên, không khí yên bình cùng các ho
     <b>Bảo tháp cao gần 45 mét</b><br>
     Một trong những công trình nổi bật nhất tại chùa chính là bảo tháp cao gần 45 mét vươn cao giữa không gian xanh mát. Từ xa, bảo tháp đã trở thành điểm nhận diện đặc biệt của chùa với vẻ đẹp uy nghi và linh thiêng. Đây cũng là nơi nhiều du khách lựa chọn để chiêm ngưỡng toàn cảnh khuôn viên chùa và lưu lại những bức ảnh ấn tượng.<br><br>
 
-    <img class="content-body-img" src="img/xaloi2.png" alt="Chùa Phật Ngọc Xá Lợi"><br>
+    <img class="content-body-img" src="./img/xaloi2.png" alt="Chùa Phật Ngọc Xá Lợi"><br>
 
     <b>Không gian tâm linh thanh tịnh và bình yên</b><br>
    Bước vào Chùa Phật Ngọc Xá Lợi, nhiều người đều cảm nhận được sự yên bình rất đặc biệt. Không gian nơi đây rộng rãi, thoáng đãng với tiếng chuông chùa vang nhẹ cùng hương trầm dịu thoảng tạo nên cảm giác thư thái và an yên. Chính vì vậy, chùa không chỉ là nơi sinh hoạt tín ngưỡng của người dân địa phương mà còn là điểm hành hương quen thuộc của đông đảo phật tử và du khách gần xa.<br><br>
 
-   <img class="content-body-img" src="img/xaloi.png" alt="Chùa Phật Ngọc Xá Lợi"><br>
+   <img class="content-body-img" src="./img/xaloi.png" alt="Chùa Phật Ngọc Xá Lợi"><br>
 
     <b>Công trình Phật giáo nổi bật giữa miền Tây</b><br>
     Trong khuôn viên chùa có nhiều công trình tiêu biểu như chánh điện, tượng Quan Thế Âm Bồ Tát cao lớn cùng các khu vực thờ tự được thiết kế công phu. Từng chi tiết kiến trúc đều mang đậm dấu ấn văn hóa Phật giáo Việt Nam, tạo nên vẻ đẹp vừa linh thiêng vừa cổ kính.<br><br
@@ -434,12 +434,12 @@ Chính sự gần gũi với thiên nhiên, không khí yên bình cùng các ho
     <b>Điểm tham quan thu hút vào các dịp lễ, Tết</b><br>
     Vào những dịp lễ lớn hay Tết Nguyên đán, Chùa Phật Ngọc Xá Lợi đón rất đông du khách và phật tử đến tham quan, cầu bình an và chiêm bái. Khung cảnh lúc này vừa nhộn nhịp vừa trang nghiêm, tạo nên nét đẹp văn hóa tâm linh đặc trưng của miền Tây Nam Bộ. <br>
     
-    <img class="content-body-img" src="img/xaloi4.png" alt="Chùa Phật Ngọc Xá Lợi"><br>
+    <img class="content-body-img" src="./img/xaloi4.png" alt="Chùa Phật Ngọc Xá Lợi"><br>
 
     </span>
     `,
 
-    img: "img/PhatNgoc.png"
+    img: "./img/PhatNgoc.png"
 },
 
 {
@@ -460,7 +460,7 @@ Chính sự gần gũi với thiên nhiên, không khí yên bình cùng các ho
 Tọa lạc tại huyện Phong Điền, thành phố Cần Thơ, Khu du lịch sinh thái Nhà Xưa là điểm đến nổi tiếng dành cho những ai yêu thích vẻ đẹp cổ kính và văn hóa miền Tây Nam Bộ. Không quá ồn ào hay hiện đại, nơi đây mang cảm giác như đưa du khách quay trở lại không gian làng quê Nam Bộ xưa với nhà cổ, vườn cây và nhịp sống bình yên.
 Ngay từ cổng vào, khung cảnh xanh mát cùng kiến trúc truyền thống đã tạo cảm giác rất thư thái và hoài niệm.<br><br>
 
-<img class="content-body-img" src="img/Nhaxua2.png" alt="Khu du lịch Nhà Xưa"><br>
+<img class="content-body-img" src="./img/Nhaxua2.png" alt="Khu du lịch Nhà Xưa"><br>
 
     <b>Nhà cổ Nam Bộ hơn trăm năm tuổi</b><br>
 Điểm nổi bật nhất tại khu du lịch chính là ngôi nhà cổ được xây dựng theo kiến trúc Nam Bộ truyền thống với tuổi đời hàng trăm năm. Công trình sử dụng nhiều loại gỗ quý, chạm khắc tinh xảo và mang đậm phong cách nhà rường xưa của miền Nam.
@@ -470,7 +470,7 @@ Những bộ bàn ghế cổ, hoành phi, câu đối cùng các chi tiết tran
 Bao quanh khu nhà cổ là khuôn viên rộng lớn với nhiều cây ăn trái, ao cá, hàng cau và những con đường nhỏ rợp bóng cây. Không khí nơi đây luôn mát mẻ, yên tĩnh và rất gần gũi với thiên nhiên.
 Nhiều du khách thích đi dạo quanh vườn, ngồi nghỉ dưới chòi lá hay đơn giản là tận hưởng cảm giác bình yên giữa không gian đậm chất miền Tây xưa. <br><br>
 
-<img class="content-body-img" src="img/Nhaxua3.png" alt="Khu du lịch Nhà Xưa"><br>
+<img class="content-body-img" src="./img/Nhaxua3.png" alt="Khu du lịch Nhà Xưa"><br>
 
     <b>Trải nghiệm văn hóa miền Tây truyền thống</b><br>
 Đến Khu du lịch sinh thái Nhà Xưa, du khách không chỉ tham quan mà còn có cơ hội tìm hiểu nhiều nét văn hóa đặc trưng của người Nam Bộ. Từ kiến trúc nhà ở, cách bài trí không gian sống cho đến những vật dụng sinh hoạt cổ đều phản ánh rõ đời sống miền Tây xưa.
@@ -483,7 +483,7 @@ Lẩu mắm<br>
 Cá tai tượng chiên xù<br>
 Các món ăn được chế biến theo kiểu truyền thống, đậm đà và gần gũi như bữa cơm quê miền Tây. <br><br>
 
-<img class="content-body-img" src="img/Nhaxua5.png" alt="Khu du lịch Nhà Xưa"><br>
+<img class="content-body-img" src="./img/Nhaxua5.png" alt="Khu du lịch Nhà Xưa"><br>
 
     <b>Góc check-in đậm chất hoài cổ</b><br>
 Với kiến trúc cổ kính cùng không gian xanh mát, khu du lịch Nhà Xưa cũng là địa điểm check-in được nhiều bạn trẻ yêu thích. Những bức tường gỗ cũ, mái ngói rêu phong hay khu vườn đầy cây xanh đều tạo nên background cực kỳ nghệ thuật và mang vibe hoài niệm.
@@ -493,7 +493,7 @@ Với kiến trúc cổ kính cùng không gian xanh mát, khu du lịch Nhà X�
 Không quá nhiều trò chơi náo nhiệt, nơi đây phù hợp với kiểu du lịch nghỉ dưỡng nhẹ nhàng, tìm kiếm sự yên bình và thư giãn. Tiếng chim hót, tiếng lá cây xào xạc cùng không khí trong lành khiến nhiều người cảm thấy như đang tạm rời xa cuộc sống vội vã bên ngoài.
 Đây là điểm đến rất thích hợp cho gia đình, người lớn tuổi hoặc những ai yêu thích văn hóa truyền thống và thiên nhiên. <br><br>
 
-<img class="content-body-img" src="img/Nhaxua4.png" alt="Khu du lịch Nhà Xưa"><br>
+<img class="content-body-img" src="./img/Nhaxua4.png" alt="Khu du lịch Nhà Xưa"><br>
 
     <b>Giá trị và ý nghĩa đặc biệt</b><br>
 Khu du lịch sinh thái Nhà Xưa không chỉ là khu du lịch sinh thái mà còn là nơi lưu giữ vẻ đẹp văn hóa, kiến trúc và lối sống truyền thống của người Nam Bộ xưa.
@@ -503,7 +503,7 @@ Giữa sự phát triển hiện đại ngày càng nhanh, nơi đây vẫn gi�
     </span>
     `,
 
-    img: "img/nhaxua.png"
+    img: "./img/nhaxua.png"
 },
 
 {
@@ -524,7 +524,7 @@ Giữa sự phát triển hiện đại ngày càng nhanh, nơi đây vẫn gi�
 Tọa lạc tại xã Long Phước, huyện Long Hồ, tỉnh Vĩnh Long, Khu tưởng niệm Đền thờ Phạm Hùng là một công trình văn hóa – lịch sử quan trọng nhằm tưởng nhớ và tri ân cố Chủ tịch Hội đồng Bộ trưởng Phạm Hùng — người chiến sĩ cách mạng kiên trung và nhà lãnh đạo mẫu mực của đất nước.
 Công trình được khánh thành vào năm 2004 và hiện là Di tích lịch sử – văn hóa cấp Quốc gia, thu hút nhiều du khách, học sinh, sinh viên và người dân đến tham quan, tìm hiểu lịch sử.<br><br>
 
-<img class="content-body-img" src="img/phamhung3.png" alt="Đền thờ Phạm Hùng"><br>
+<img class="content-body-img" src="./img/phamhung3.png" alt="Đền thờ Phạm Hùng"><br>
 
     <b>Không gian trang nghiêm mang đậm kiến trúc truyền thống</b><br>
 Ngay từ khi bước vào khu tưởng niệm, du khách có thể cảm nhận được bầu không khí trang nghiêm và yên tĩnh. Toàn bộ công trình được thiết kế theo phong cách truyền thống Việt Nam với mái ngói cong, cột gỗ lớn cùng khuôn viên rộng rãi nhiều cây xanh.
@@ -534,7 +534,7 @@ Kiến trúc nơi đây vừa giản dị vừa uy nghiêm, tạo cảm giác th
 Bên trong khu tưởng niệm trưng bày rất nhiều hình ảnh, tư liệu và hiện vật gắn liền với cuộc đời hoạt động cách mạng của Phạm Hùng. Từ những vật dụng đời thường, tài liệu lịch sử đến các bức ảnh quý đều giúp tái hiện rõ nét hành trình cống hiến của ông cho đất nước.
 Thông qua những kỷ vật ấy, du khách có thể hiểu thêm về cuộc sống giản dị, tinh thần kiên cường và sự tận tụy của một nhà lãnh đạo suốt đời vì nhân dân.<br><br>
 
-<img class="content-body-img" src="img/phamhung2.png" alt="Đền thờ Phạm Hùng"><br>
+<img class="content-body-img" src="./img/phamhung2.png" alt="Đền thờ Phạm Hùng"><br>
 
     <b>Tái hiện hành trình cách mạng đầy dấu ấn</b><br>
 Không gian trưng bày tại đây được sắp xếp theo từng giai đoạn lịch sử, giúp người xem dễ dàng theo dõi quá trình hoạt động cách mạng của đồng chí Phạm Hùng từ thời kháng chiến đến khi giữ những trọng trách lớn của đất nước.
@@ -544,7 +544,7 @@ Mỗi tư liệu, mỗi câu chuyện đều phản ánh tinh thần yêu nướ
 Khu tưởng niệm không chỉ là nơi tham quan mà còn mang giá trị giáo dục sâu sắc. Nhiều trường học và đoàn thể thường tổ chức cho học sinh, sinh viên đến đây để tìm hiểu lịch sử, học tập tinh thần yêu nước và ý chí vượt khó của thế hệ đi trước.
 Không gian yên bình cùng những câu chuyện lịch sử chân thực giúp nơi đây trở thành địa điểm ý nghĩa trong việc gìn giữ và truyền tải truyền thống cách mạng cho thế hệ trẻ hôm nay.<br><br>
 
-<img class="content-body-img" src="img/phamhung4.png" alt="Đền thờ Phạm Hùng"><br>
+<img class="content-body-img" src="./img/phamhung4.png" alt="Đền thờ Phạm Hùng"><br>
 
     <b>Không gian xanh yên bình giữa miền quê Vĩnh Long</b>
 Bao quanh khu tưởng niệm là khung cảnh xanh mát đặc trưng của miền Tây với cây cối, ao hồ và không khí trong lành. Sự kết hợp giữa thiên nhiên yên bình và kiến trúc trang nghiêm tạo nên cảm giác nhẹ nhàng nhưng đầy sâu lắng cho du khách khi ghé thăm.
@@ -558,7 +558,7 @@ Giữa nhịp sống hiện đại, công trình này vẫn giữ vai trò quan 
     </span>
     `,
 
-    img: "img/phamhung.png"
+    img: "./img/phamhung.png"
 },
 
 {
@@ -579,7 +579,7 @@ Giữa nhịp sống hiện đại, công trình này vẫn giữ vai trò quan 
 Tọa lạc tại trung tâm Vĩnh Long, Chùa Ông Thất Phủ Miếu, còn gọi là Vĩnh An Cung, là một trong những công trình tín ngưỡng nổi bật và lâu đời nhất của cộng đồng người Hoa tại miền Tây Nam Bộ. Ngôi miếu được xây dựng trong khoảng thời gian từ năm 1892 đến 1909, mang đậm dấu ấn văn hóa, kiến trúc và tín ngưỡng truyền thống của người Hoa xưa.
 Với giá trị đặc biệt về lịch sử và nghệ thuật, nơi đây đã được công nhận là Di tích kiến trúc nghệ thuật cấp Quốc gia vào năm 1994.<br><br>
 
-<img class="content-body-img" src="img/Thatphu2.png" alt="Chùa Ông Thất Phủ Miếu"><br>
+<img class="content-body-img" src="./img/Thatphu2.png" alt="Chùa Ông Thất Phủ Miếu"><br>
 
     <b>Kiến trúc “nội công ngoại quốc” độc đáo</b><br>
 Điểm nổi bật nhất của Chùa Ông chính là lối kiến trúc “nội công ngoại quốc” — kiểu thiết kế truyền thống đặc trưng trong kiến trúc Hoa cổ. Bố cục công trình được xây dựng cân đối, chặt chẽ với nhiều dãy nhà liên kết tạo nên không gian vừa uy nghi vừa linh thiêng.
@@ -589,7 +589,7 @@ Ngay từ cổng vào, du khách đã có thể cảm nhận được vẻ đẹ
 Một trong những điều khiến nhiều người thích thú khi tham quan chùa là hệ thống chạm khắc và trang trí cực kỳ công phu. Các chi tiết như rồng, phượng, hoa lá hay linh vật đều được chế tác tỉ mỉ trên gỗ, đá và gốm sứ.
 Đặc biệt, những bức phù điêu gốm trên mái chùa tái hiện nhiều tích truyện dân gian và văn hóa truyền thống Trung Hoa với màu sắc sống động và đường nét tinh tế. Dù đã trải qua hơn một thế kỷ, nhiều chi tiết kiến trúc vẫn giữ được vẻ đẹp gần như nguyên vẹn. <br><br>
 
-<img class="content-body-img" src="img/Thatphu3.png" alt="Chùa Ông Thất Phủ Miếu"><br>
+<img class="content-body-img" src="./img/Thatphu3.png" alt="Chùa Ông Thất Phủ Miếu"><br>
 
     <b>Nơi thờ Quan Thánh Đế Quân linh thiêng</b><br>
 Chùa Ông Thất Phủ Miếu là nơi thờ Quan Thánh Đế Quân — vị thần biểu tượng cho lòng trung nghĩa, chính trực và bảo hộ việc làm ăn buôn bán của người Hoa. Chính vì vậy, nơi đây không chỉ là địa điểm tín ngưỡng mà còn là trung tâm sinh hoạt văn hóa tinh thần quan trọng của cộng đồng người Hoa tại Vĩnh Long.
@@ -599,7 +599,7 @@ Nhiều người dân và du khách thường đến chùa để cầu bình an,
 Bước vào khuôn viên chùa, nhiều người đều ấn tượng bởi không khí yên tĩnh và cổ kính rất đặc biệt. Ánh đèn lồng đỏ, khói nhang nghi ngút cùng mùi trầm hương thoang thoảng tạo nên cảm giác linh thiêng nhưng vẫn rất gần gũi.
 Dù nằm giữa thành phố, nơi đây vẫn giữ được vẻ trầm mặc của một công trình hơn trăm năm tuổi, khiến du khách có cảm giác như đang bước vào một góc phố cổ của người Hoa xưa.<br><br>
 
-<img class="content-body-img" src="img/Thatphu4.png" alt="Chùa Ông Thất Phủ Miếu"><br>
+<img class="content-body-img" src="./img/Thatphu4.png" alt="Chùa Ông Thất Phủ Miếu"><br>
 
     <b>Các lễ hội tâm linh đặc sắc và sôi động</b><br>
 Không chỉ nổi bật về kiến trúc, Chùa Ông còn thu hút đông đảo du khách nhờ các lễ hội truyền thống diễn ra hằng năm, đặc biệt vào các dịp vía Quan Công và những ngày lễ lớn của cộng đồng người Hoa.
@@ -613,7 +613,7 @@ Giữa nhịp sống hiện đại, Chùa Ông vẫn giữ nguyên vẻ đẹp c
     </span>
     `,
 
-    img: "img/Thatphu.png"
+    img: "./img/Thatphu.png"
 },
 
 {
@@ -638,7 +638,7 @@ Tọa lạc trên đường Trần Phú, phường 4, thành phố Vĩnh Long, V
 Văn Thánh Miếu Vĩnh Long được xây dựng vào năm 1866 nhằm đề cao tư tưởng Nho giáo và tinh thần hiếu học của người dân Nam Bộ. Trải qua hơn một thế kỷ với nhiều biến động lịch sử, công trình vẫn giữ được nét cổ kính và trang nghiêm vốn có.
 Không chỉ là nơi thờ tự, Văn Thánh Miếu còn từng là trung tâm sinh hoạt văn hóa, nơi gặp gỡ của các nhà nho, trí thức và những người yêu văn chương thời xưa.<br><br>
 
-<img class="content-body-img" src="img/VanThanhMieu2.png" alt="Văn Thánh Miếu Vĩnh Long"><br>
+<img class="content-body-img" src="./img/VanThanhMieu2.png" alt="Văn Thánh Miếu Vĩnh Long"><br>
 
     <b>Nơi tôn vinh truyền thống hiếu học và tôn sư trọng đạo</b><br>
 Văn Thánh Miếu là nơi thờ Khổng Tử cùng các bậc hiền triết Nho giáo, thể hiện tinh thần “tôn sư trọng đạo” và truyền thống hiếu học của dân tộc Việt Nam.
@@ -648,7 +648,7 @@ Không gian nơi đây mang vẻ trang nghiêm và thanh tịnh, như một lờ
 Văn Thánh Miếu Vĩnh Long còn gắn liền với nhiều danh nhân và học giả nổi tiếng của Nam Bộ như Phan Thanh Giản hay Võ Trường Toản — những người có đóng góp lớn cho giáo dục và văn hóa dân tộc.
 Chính điều đó đã làm cho nơi đây không chỉ mang giá trị kiến trúc mà còn trở thành một “địa chỉ đỏ” về truyền thống học tập và tinh thần yêu nước của người Nam Bộ xưa.<br><br>
 
-<img class="content-body-img" src="img/VanThanhMieu3.png" alt="Văn Thánh Miếu Vĩnh Long"><br>
+<img class="content-body-img" src="./img/VanThanhMieu3.png" alt="Văn Thánh Miếu Vĩnh Long"><br>
 
     <b>Cổng Tam quan cổ kính đậm dấu ấn truyền thống</b><br>
 Một trong những điểm gây ấn tượng đầu tiên khi bước vào Văn Thánh Miếu chính là cổng Tam quan cổ kính với kiến trúc trang nghiêm và các họa tiết “lưỡng long chầu nhật” đặc trưng.
@@ -662,7 +662,7 @@ Dọc theo lối đi còn có nhiều bia đá ghi lại dấu ấn lịch sử,
 Một công trình nổi bật khác trong khuôn viên là Văn Xương Các — nơi thờ thần văn học và từng là không gian sinh hoạt văn chương của các nho sĩ ngày trước.
 Dù trải qua thời gian dài, nơi đây vẫn giữ được vẻ đẹp nhẹ nhàng, cổ kính và đậm chất học thuật, gợi nhớ về một thời kỳ Nho học phát triển mạnh mẽ ở Nam Bộ.<br><br>
 
-<img class="content-body-img" src="img/VanThanhMieu4.png" alt="Văn Thánh Miếu Vĩnh Long"><br>
+<img class="content-body-img" src="./img/VanThanhMieu4.png" alt="Văn Thánh Miếu Vĩnh Long"><br>
 
     <b>Điện Đại Thành – trung tâm linh thiêng của Văn Thánh Miếu</b><br>
 Khu vực quan trọng nhất chính là Điện Đại Thành — nơi thờ Khổng Tử và các học trò xuất sắc của ông. Không gian bên trong trang nghiêm với nhiều hoành phi, câu đối và kiến trúc gỗ truyền thống mang đậm dấu ấn văn hóa Á Đông.
@@ -680,7 +680,7 @@ Không chỉ là di tích cổ, nơi đây còn là biểu tượng cho truyền
     </span>
     `,
 
-    img: "img/VanThanhMieu.png"
+    img: "./img/VanThanhMieu.png"
 },
 
 {
@@ -706,7 +706,7 @@ Không chỉ mang giá trị lịch sử sâu sắc, nơi đây còn là điểm
 Khu di tích có diện tích rộng hơn 1,5 ha với nhiều công trình được bố trí hài hòa giữa cây xanh và kiến trúc truyền thống. Ngay khi bước vào, du khách sẽ cảm nhận được bầu không khí yên bình, trang nghiêm và cổ kính rất đặc biệt.
 Không gian nơi đây vừa mang vẻ linh thiêng của một khu tưởng niệm, vừa tạo cảm giác thanh tịnh nhờ những hàng cây xanh mát và khung cảnh yên ả đặc trưng của miền quê Nam Bộ.<br><br>
 
-<img class="content-body-img" src="img/NguyenDinhChieu2.png" alt="khu di tích lăng mộ Nguyễn Đình Chiểu"><br>
+<img class="content-body-img" src="./img/NguyenDinhChieu2.png" alt="khu di tích lăng mộ Nguyễn Đình Chiểu"><br>
 
     <b>Kiến trúc truyền thống đậm bản sắc Việt Nam</b><br>
 Một trong những điểm nổi bật của khu di tích chính là kiến trúc mang đậm nét truyền thống Việt Nam. Các công trình sử dụng mái ngói âm dương, hoa văn cổ cùng kiểu xây dựng “trùng thiềm điệp ốc” đặc trưng trong kiến trúc đình chùa xưa.
@@ -716,7 +716,7 @@ Những đường nét chạm khắc tinh tế, màu sắc trầm ấm và bố 
 Điểm gây ấn tượng đầu tiên với nhiều du khách là cổng tam quan rộng lớn mang phong cách đình chùa truyền thống Việt Nam. Với mái cong cổ kính và các họa tiết trang trí tinh xảo, công trình này tạo nên cảm giác uy nghiêm ngay từ lối vào.
 Không chỉ là cổng chính, đây còn được xem như biểu tượng mở đầu cho hành trình tìm hiểu cuộc đời và sự nghiệp của Nguyễn Đình Chiểu.<br><br>
 
-<img class="content-body-img" src="img/NguyenDinhChieu3.png" alt="Khu di tích lăng mộ Nguyễn Đình Chiểu"><br>
+<img class="content-body-img" src="./img/NguyenDinhChieu3.png" alt="Khu di tích lăng mộ Nguyễn Đình Chiểu"><br>
 
     <b>Nhà bia ghi dấu cuộc đời và công đức của Nguyễn Đình Chiểu</b><br>
 Bên trong khu di tích là nhà bia — nơi lưu giữ những thông tin quan trọng về tiểu sử, sự nghiệp và công lao của Nguyễn Đình Chiểu đối với đất nước và nền văn học dân tộc.
@@ -726,7 +726,7 @@ Qua các tư liệu được trưng bày, du khách có thể hiểu thêm về 
 Đền thờ mới là công trình nổi bật nhất trong khu di tích và là nơi thờ chính của Nguyễn Đình Chiểu. Bên trong có tượng đồng của ông cùng nhiều hình ảnh, tài liệu và hiện vật lịch sử quý giá liên quan đến cuộc đời và sự nghiệp văn chương yêu nước.
 Không gian nơi đây luôn mang vẻ trang nghiêm và yên tĩnh, thu hút đông đảo người dân, học sinh và du khách đến dâng hương, tham quan và tìm hiểu lịch sử.<br><br>
 
-<img class="content-body-img" src="img/NguyenDinhChieu4.png" alt="khu di tích lăng mộ Nguyễn Đình Chiểu"><br>
+<img class="content-body-img" src="./img/NguyenDinhChieu4.png" alt="khu di tích lăng mộ Nguyễn Đình Chiểu"><br>
 
     <b>Đền thờ cũ và khu mộ – nơi an nghỉ của gia đình Nguyễn Đình Chiểu</b><br>
 Ngoài đền thờ mới, khu di tích còn lưu giữ đền thờ cũ cùng khu mộ của Nguyễn Đình Chiểu và gia đình. Đây là nơi an nghỉ lâu đời mang nhiều giá trị lịch sử và tinh thần đặc biệt.
@@ -739,7 +739,7 @@ Giữa nhịp sống hiện đại, nơi đây vẫn giữ được vẻ đẹp 
     </span>
     `,
 
-    img: "img/NguyenDinhChieu.png"
+    img: "./img/NguyenDinhChieu.png"
 },
 
 {
@@ -764,7 +764,7 @@ Không chỉ là nơi ghi dấu nhiều sự kiện lịch sử quan trọng, kh
 Ngay khi bước vào khu di tích, du khách có thể cảm nhận được bầu không khí trang nghiêm và đầy chiều sâu lịch sử. Không gian nơi đây được bao phủ bởi cây xanh, mang nét yên bình nhưng vẫn gợi lên cảm giác thiêng liêng về một thời kỳ đấu tranh gian khổ của dân tộc.
 Nhiều hạng mục trong khu di tích được phục dựng và bảo tồn nhằm tái hiện rõ nét cuộc sống, hoạt động cách mạng của lực lượng kháng chiến năm xưa.<br><br>
 
-<img class="content-body-img" src="img/Caingang2.png" alt="Di tích Cái Ngang"><br>
+<img class="content-body-img" src="./img/Caingang2.png" alt="Di tích Cái Ngang"><br>
 
     <b>Nơi ghi dấu tinh thần đấu tranh kiên cường</b><br>
 Khu di tích lịch sử cách mạng Cái Ngang từng là căn cứ hoạt động quan trọng của lực lượng cách mạng trong thời kỳ kháng chiến chống thực dân và đế quốc. Đây là nơi diễn ra nhiều hoạt động bí mật, tổ chức phong trào đấu tranh và bảo vệ lực lượng cách mạng ở miền Tây Nam Bộ.
@@ -774,7 +774,7 @@ Những câu chuyện lịch sử gắn liền với khu di tích giúp du khác
 Bên trong khu di tích có nhiều khu vực trưng bày hình ảnh, tài liệu và hiện vật lịch sử liên quan đến phong trào cách mạng địa phương. Các mô hình nhà ở, nơi hội họp hay khu hoạt động bí mật được phục dựng khá chân thực, giúp người xem dễ hình dung về hoàn cảnh chiến đấu gian khó ngày trước.
 Thông qua những hiện vật và tư liệu này, nhiều thế hệ trẻ có cơ hội tiếp cận lịch sử theo cách trực quan và sinh động hơn.<br><br>
 
-<img class="content-body-img" src="img/Caingang3.png" alt="Di tích Cái Ngang"><br>
+<img class="content-body-img" src="./img/Caingang3.png" alt="Di tích Cái Ngang"><br>
 
     <b>Không gian xanh yên bình giữa miền quê Vĩnh Long<br>
 Một điểm khiến nhiều người ấn tượng khi đến đây là khung cảnh rất yên tĩnh và xanh mát. Bao quanh khu di tích là cây cối, vườn tược và nét bình dị đặc trưng của miền quê Nam Bộ.
@@ -784,7 +784,7 @@ Sự kết hợp giữa thiên nhiên thanh bình và không gian lịch sử t�
 Khu di tích thường được các trường học, đoàn thể và nhiều du khách lựa chọn làm nơi tham quan, học tập truyền thống cách mạng. Đây là nơi giúp thế hệ trẻ hiểu hơn về sự hy sinh của cha ông, từ đó thêm trân trọng hòa bình và giá trị của cuộc sống hôm nay.
 Nhiều hoạt động dâng hương, sinh hoạt truyền thống hay tìm hiểu lịch sử cũng thường xuyên được tổ chức tại đây.<br><br>
 
-<img class="content-body-img" src="img/Caingang4.png" alt="di tích Cái Ngang"><br>
+<img class="content-body-img" src="./img/Caingang4.png" alt="di tích Cái Ngang"><br>
 
     <b>Giá trị và ý nghĩa đặc biệt</b><br>
 Khu di tích lịch sử cách mạng Cái Ngang không chỉ là một di tích lịch sử quan trọng mà còn là biểu tượng cho tinh thần yêu nước và ý chí kiên cường của người dân miền Tây Nam Bộ trong thời chiến.
@@ -792,7 +792,7 @@ Giữa cuộc sống hiện đại, nơi đây vẫn giữ vai trò lưu giữ k
 
     </span>
     `,
-    img:"img/Caingang.png"
+    img:"./img/Caingang.png"
    },
 ];
 // 4. VÒNG LẶP ĐỔ ĐIỂM GHIM (MARKER) VÀ XỬ LÝ SỰ KIỆN
