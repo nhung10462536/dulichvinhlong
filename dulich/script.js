@@ -37,7 +37,7 @@ Sự ra đời của cầu không chỉ giúp việc đi lại thuận tiện h�
     Khánh thành vào năm 2000, Cầu Mỹ Thuận là cây cầu dây văng đầu tiên được xây dựng tại Việt Nam. Đây từng được xem là công trình mang tính đột phá về kỹ thuật và kiến trúc giao thông thời bấy giờ.
 Thiết kế dây văng hiện đại cùng hai trụ tháp cao vươn lên giữa dòng sông tạo nên hình ảnh rất ấn tượng. Không chỉ mang vai trò giao thông, cây cầu còn trở thành biểu tượng cho sự đổi mới và phát triển của miền Tây.
 <br><br>
-    <img class="content-body-img" src="./img/CauMyThuan2.png" alt="Cầu Mỹ Thuận góc nhìn từ xa"><br>
+    <img class="content-body-img" src="/img/CauMyThuan2.png" alt="Cầu Mỹ Thuận góc nhìn từ xa"><br>
 
     <b>Vẻ đẹp nổi bật giữa dòng sông Tiền</b><br>
     Từ xa nhìn lại, Cầu Mỹ Thuận nổi bật với những dây cáp trắng tỏa rộng như cánh quạt giữa nền trời xanh và dòng sông mênh mông. Ban ngày, cây cầu mang vẻ đẹp hiện đại, mạnh mẽ; còn khi đêm xuống, hệ thống đèn chiếu sáng khiến toàn bộ công trình trở nên lung linh và cực kỳ nổi bật.
@@ -53,7 +53,7 @@ Nhiều người thích dừng chân ngắm cảnh, chụp ảnh hoặc đơn gi
     Đối với người dân miền Tây, Cầu Mỹ Thuận không chỉ là cây cầu giao thông mà còn gắn liền với nhiều ký ức và sự thay đổi của vùng đất này. Từ những ngày còn chen chúc qua phà đến khi có cây cầu hiện đại nối liền đôi bờ, nơi đây đã chứng kiến bước chuyển mình mạnh mẽ của cả khu vực.
 Chính vì vậy, cây cầu mang ý nghĩa không chỉ về kinh tế mà còn về tinh thần và niềm tự hào của người dân Đồng bằng sông Cửu Long.<br><br>
 
-<img class="content-body-img" src="./img/CauMyThuan4.png" alt="Cầu Mỹ Thuận góc nhìn từ xa"><br>
+<img class="content-body-img" src="/img/CauMyThuan4.png" alt="Cầu Mỹ Thuận góc nhìn từ xa"><br>
 
     <b>Điểm kết nối du lịch miền Tây</b><br>
     Nhờ vị trí quan trọng, Cầu Mỹ Thuận cũng là cửa ngõ kết nối nhiều điểm du lịch nổi tiếng của miền Tây như Cù Lao An Bình, Chùa Phật Ngọc Xá Lợi hay các vườn trái cây đặc trưng của Vĩnh Long và Tiền Giang.
@@ -65,7 +65,7 @@ Giữa dòng sông Tiền rộng lớn, hình ảnh Cầu Mỹ Thuận vẫn lu�
 
     </span>
     `,
-    img: "CauMyThuan.png"
+    img: "/img/CauMyThuan3.png"
 },
 
 {
@@ -92,7 +92,7 @@ Nhờ vị trí nằm gần Cù Lao An Bình, du khách có thể dễ dàng k�
     Điểm khiến nhiều người yêu thích Vinh Sang chính là không gian rộng rãi, phủ đầy cây xanh và mang đậm nét miệt vườn Nam Bộ. Những hàng dừa, ao cá, vườn trái cây cùng các con đường nhỏ ven sông tạo nên khung cảnh rất yên bình và thư thái.
 Dù là đi cùng gia đình, bạn bè hay theo đoàn du lịch, nơi đây đều mang lại cảm giác gần gũi như đang về quê miền Tây thật sự.<br><br>
 
-<img class="content-body-img" src="./img/khudulichvinhsang.png" alt="Khu du lịch Vinh Sang"><br>
+<img class="content-body-img" src="/img/khudulichvinhsang.png" alt="Khu du lịch Vinh Sang"><br>
 
     <b>Trải nghiệm “làm nông dân miền Tây” cực thú vị</b><br>
     Một trong những hoạt động hấp dẫn nhất tại Vinh Sang là trải nghiệm các trò chơi dân gian và cuộc sống nông thôn miền Tây. Du khách có thể thử đi cầu khỉ, chèo xuồng, bắt cá dưới mương hay tham gia tát mương bắt cá — những hoạt động vừa vui vừa đậm chất miền quê.
@@ -106,7 +106,7 @@ Việc tự tay hái trái và thưởng thức ngay tại vườn mang lại tr
     Ngoài trải nghiệm sinh thái, Vinh Sang còn có nhiều trò chơi dân gian và hoạt động ngoài trời phù hợp cho cả trẻ em lẫn người lớn. Những trò như đua heo, câu cá sấu, đi xe đạp qua cầu hay chèo thuyền luôn tạo không khí sôi động và vui nhộn cho du khách.
 Chính sự kết hợp giữa thiên nhiên và giải trí đã khiến nơi đây trở thành địa điểm du lịch cuối tuần được nhiều gia đình yêu thích.<br><br>
     
-<img class="content-body-img" src="./img/khudulichvinhsang 4.png" alt="Khu du lịch Vinh Sang"><br>
+<img class="content-body-img" src="/img/khudulichvinhsang 4.png" alt="Khu du lịch Vinh Sang"><br>
 
 <b>Thưởng thức đặc sản miền Tây hấp dẫn</b><br>
     Ẩm thực tại Vinh Sang mang đậm hương vị miền Tây với nhiều món đặc sản dân dã như:
@@ -119,7 +119,7 @@ Các món ăn được chế biến từ nguyên liệu tươi ngon địa phư�
 Không quá hiện đại hay sang trọng theo kiểu resort lớn, Vinh Sang hấp dẫn bởi sự mộc mạc và thư thái. Nhiều du khách đến đây đơn giản chỉ để tận hưởng không khí trong lành, ngồi ngắm sông nước hay nghe tiếng chim giữa vườn cây xanh mát.
 Đây cũng là nơi phù hợp để “đổi gió” cuối tuần, tránh xa nhịp sống thành phố ồn ào và tìm lại cảm giác nhẹ nhàng, bình yên. <br><br>
 
-<img class="content-body-img" src="./img/khudulichvinhsang 3.png" alt="Khu du lịch Vinh Sang"><br>
+<img class="content-body-img" src="/img/khudulichvinhsang 3.png" alt="Khu du lịch Vinh Sang"><br>
 
 <b>Giá trị và sức hút đặc biệt của Vinh Sang</b><br>
 Khu du lịch Vinh Sang không chỉ là khu du lịch sinh thái nổi tiếng mà còn góp phần quảng bá văn hóa miệt vườn và đời sống miền Tây Nam Bộ đến với du khách gần xa.
@@ -128,7 +128,7 @@ Sự kết hợp giữa thiên nhiên, trò chơi dân gian, ẩm thực và tr�
     </span>
     `,
 
-    img: "./img/khudulichvinhsang 2.png"
+    img: "/img/khudulichvinhsang 2.png"
 },
 
 {
@@ -154,7 +154,7 @@ Ngay từ khi đặt chân tới Ba Động, nhiều người đã cảm nhận 
     Điều đặc biệt nhất của Biển Ba Động chính là nét đẹp tự nhiên chưa bị du lịch hóa quá nhiều. Không có quá nhiều công trình hiện đại hay sự ồn ào của các khu vui chơi đông đúc, nơi đây vẫn giữ được vẻ mộc mạc vốn có của biển miền Tây.
 Chính sự yên tĩnh ấy lại trở thành điều khiến nhiều người yêu thích Ba Động — một nơi lý tưởng để tạm rời xa nhịp sống vội vã và tìm lại cảm giác thư giãn thật sự.<br><br>
 
-<img class="content-body-img" src="./img/BaDong3.png" alt="Biển Ba Động"><br>
+<img class="content-body-img" src="/img/BaDong3.png" alt="Biển Ba Động"><br>
 
     <b>Rừng phi lao xanh mát ven biển</b><br>
    Dọc theo bờ biển là những hàng phi lao cao vút chạy dài tạo nên khung cảnh rất đặc trưng của Ba Động. Những tán cây xanh không chỉ giúp chắn gió, giữ cát mà còn mang đến không gian mát mẻ và cực kỳ chill cho du khách.
@@ -164,7 +164,7 @@ Tiếng gió biển hòa cùng tiếng lá phi lao xào xạc tạo cảm giác 
     Biển Ba Động sở hữu bãi cát dài, thoải và khá rộng, rất thích hợp để đi dạo, thư giãn hoặc ngồi ngắm sóng biển. Dù không quá sôi động, nơi đây lại có kiểu đẹp nhẹ nhàng khiến người ta càng ở lâu càng thấy dễ chịu.
 Nhiều du khách thích đơn giản chỉ là đi chân trần trên cát, nghe tiếng sóng biển và tận hưởng bầu không khí trong lành — cảm giác rất khác với sự ồn ào thường thấy ở các thành phố lớn. <br><br>
 
-<img class="content-body-img" src="./img/BaDong5.png" alt="Biển Ba Động"><br>
+<img class="content-body-img" src="/img/BaDong5.png" alt="Biển Ba Động"><br>
 
     <b>Bình minh và hoàng hôn đẹp như phim</b><br>
 Một trong những khoảnh khắc được yêu thích nhất tại Ba Động chính là lúc bình minh và hoàng hôn. Ánh nắng nhẹ phủ lên mặt biển cùng sắc trời chuyển màu tạo nên khung cảnh cực kỳ “ăn ảnh” và lãng mạn.
@@ -174,7 +174,7 @@ Một trong những khoảnh khắc được yêu thích nhất tại Ba Động
 Đến Ba Động, du khách có thể tham gia nhiều hoạt động thư giãn như tắm biển, dạo chơi ven bờ hay cắm trại dưới rừng phi lao. Không gian rộng rãi và thoáng đãng khiến nơi đây rất phù hợp cho các buổi picnic cùng gia đình hoặc bạn bè.
 Ngoài ra, việc ngồi bên bờ biển nghe sóng vỗ, tận hưởng gió mát và không khí yên bình cũng đã là một trải nghiệm đáng nhớ đối với nhiều người.<br><br>
 
-<img class="content-body-img" src="./img/BaDong4.png" alt="Biển Ba Động"><br>
+<img class="content-body-img" src="/img/BaDong4.png" alt="Biển Ba Động"><br>
 
 <b>Hải sản tươi ngon đậm vị miền biển</b><br>
 Một điều không thể bỏ qua khi đến Ba Động chính là các món hải sản tươi sống như nghêu, sò, cua hay tôm biển. Hải sản ở đây thường được chế biến đơn giản nhưng vẫn giữ được vị ngọt tự nhiên rất hấp dẫn.
@@ -187,7 +187,7 @@ Giữa thời điểm nhiều bãi biển ngày càng đông đúc và hiện đ
     </span>
     `,
 
-    img: "./img/BaDong.png"
+    img: "/img/BaDong.png"
 },
 
 {
@@ -211,7 +211,7 @@ Giữa thời điểm nhiều bãi biển ngày càng đông đúc và hiện đ
     <b>Thiên đường trái cây ngọt ngào quanh năm</b><br>
     Nhắc đến Cù Lao An Bình là nhắc đến những khu vườn trái cây rộng bạt ngàn với đủ loại đặc sản miền Tây như chôm chôm, nhãn, xoài, măng cụt hay sầu riêng. Vào mùa trái chín, cả khu vườn rực rỡ sắc màu, thơm lừng khiến ai đi ngang cũng khó cưỡng lại. Điều thú vị nhất là du khách có thể tự tay hái trái cây và thưởng thức ngay tại chỗ — vừa tươi, vừa ngọt, vừa đúng chuẩn trải nghiệm miệt vườn chính hiệu.<br><br>
 
-    <img class="content-body-img" src="./img/Cu LaoAnBinh4.png" alt="Cù Lao An Bình"><br>
+    <img class="content-body-img" src="/img/Cu LaoAnBinh4.png" alt="Cù Lao An Bình"><br>
 
     <b>Không gian xanh mát và bình yên</b><br>
     Điểm khiến nhiều người yêu thích Cù Lao An Bình không chỉ nằm ở cảnh đẹp mà còn ở cảm giác thư thái hiếm có. Những con rạch nhỏ len lỏi dưới bóng dừa, tiếng chim hót, tiếng nước chảy nhẹ và gió sông mát rượi tạo nên khung cảnh rất dễ chịu. Đây là nơi mà chỉ cần ngồi ngắm cảnh thôi cũng đủ thấy lòng nhẹ nhàng hơn rất nhiều.<br><br>
@@ -219,14 +219,14 @@ Giữa thời điểm nhiều bãi biển ngày càng đông đúc và hiện đ
     <b>Nét đẹp miền Tây mộc mạc và gần gũi</b><br>
     Cù lao vẫn giữ được vẻ đẹp đặc trưng của làng quê Nam Bộ với nhà vườn truyền thống, cầu khỉ, xuồng ghe và những con đường nhỏ rợp bóng cây. Người dân nơi đây thân thiện, hiếu khách và chân chất. Nếu ở homestay, du khách còn có cơ hội sinh hoạt cùng người dân địa phương, tự nấu ăn, chèo xuồng hay nghe kể chuyện miền Tây — mang lại cảm giác gần gũi như đang về quê.<br><br>
 
-<img class="content-body-img" src="./img/CuLaoAnBinh2.png" alt="Cù Lao An Bình"><br>
+<img class="content-body-img" src="/img/CuLaoAnBinh2.png" alt="Cù Lao An Bình"><br>
 
     <b>Trải nghiệm chèo xuồng đậm chất miền Tây</b><br>
 Một hoạt động mà hầu như du khách nào cũng muốn thử là chèo xuồng qua những con kênh nhỏ. Ngồi trên chiếc xuồng len lỏi giữa hai hàng dừa nước xanh rì, nghe tiếng mái chèo khua nhẹ mặt nước mới cảm nhận rõ nét vẻ đẹp rất riêng của miền Tây: không quá náo nhiệt nhưng lại khiến người ta nhớ mãi.
 Đờn ca tài tử – nét văn hóa đặc trưng Nam Bộ
 Ngoài cảnh đẹp, Cù Lao An Bình còn hấp dẫn bởi Đờn ca tài tử Nam Bộ — loại hình nghệ thuật truyền thống đặc trưng của miền Tây. Những giai điệu mộc mạc, sâu lắng vang lên giữa không gian sông nước tạo nên cảm giác vừa thư giãn vừa đầy hoài niệm. Đây cũng là nét văn hóa góp phần gìn giữ bản sắc Nam Bộ xưa. <br><br>
 
-<img class="content-body-img" src="./img/CuLaoAnBinh3.png" alt="Cù Lao An Bình"><br>
+<img class="content-body-img" src="/img/CuLaoAnBinh3.png" alt="Cù Lao An Bình"><br>
 
    <b> Ẩm thực miền Tây hấp dẫn</b><br>
 Đến cù lao mà bỏ qua ẩm thực thì thật đáng tiếc. Nơi đây có nhiều món đặc sản hấp dẫn như Cá tai tượng chiên xù vàng giòn, Lẩu mắm đậm vị hay Bánh xèo nóng hổi ăn cùng rau vườn tươi xanh. Các món ăn đều mang hương vị dân dã nhưng rất đậm đà và khó quên.<br><br>
@@ -237,7 +237,7 @@ Không chỉ là điểm du lịch sinh thái nổi tiếng, Cù Lao An Bình c�
     </span>
     `,
 
-    img: "./img/CuLaoAnBinh.png"
+    img: "/img/CuLaoAnBinh.png"
 },
 
 {
@@ -261,7 +261,7 @@ Không chỉ là điểm du lịch sinh thái nổi tiếng, Cù Lao An Bình c�
     <b>Vẻ đẹp văn hóa truyền thống còn lưu giữ đến hôm nay</b><br>
     Điều làm nên sức hút đặc biệt của Chợ nổi Trà Ôn chính là nét văn hóa giao thương trên sông vẫn được duy trì qua nhiều thế hệ. Những chiếc ghe, xuồng chở đầy nông sản lênh đênh giữa dòng nước tạo nên khung cảnh rất đặc trưng của miền Tây xưa. Cuộc sống nơi đây diễn ra chậm rãi nhưng đầy sức sống, phản ánh rõ nét nếp sinh hoạt và lao động của người dân vùng hạ lưu sông Hậu.<br><br>
 
-<img class="content-body-img" src="./img/chonoi2.png" alt="Chợ nổi Trà Ôn"><br>
+<img class="content-body-img" src="/img/chonoi2.png" alt="Chợ nổi Trà Ôn"><br>
 
     <b>Chợ họp theo con nước – nét riêng hiếm nơi nào có</b><br>
     Không giống nhiều chợ nổi khác thường họp vào sáng sớm theo giờ cố định, Chợ nổi Trà Ôn lại nhộn nhịp nhất khi nước bắt đầu lớn. Nước càng dâng cao thì ghe xuồng từ khắp nơi càng tập trung đông đúc, tạo nên khung cảnh tấp nập giữa mênh mông sông nước. Chính nhịp sống “theo con nước” ấy đã làm nên nét riêng rất đặc biệt của chợ nổi này.<br><br>
@@ -269,7 +269,7 @@ Không chỉ là điểm du lịch sinh thái nổi tiếng, Cù Lao An Bình c�
     <b>“Cây bẹo” – cách quảng cáo độc đáo của miền Tây</b><br>
     Một hình ảnh cực kỳ quen thuộc tại chợ nổi là những cây sào dài được dựng trên ghe, gọi là “cây bẹo”. Người bán sẽ treo sản phẩm mình kinh doanh lên đó như cam sành, bưởi Năm Roi, khoai lang hay dưa hấu để khách từ xa có thể nhận biết. Không cần bảng hiệu hay loa quảng cáo, chỉ với cây bẹo đơn giản, cả khu chợ đã mang đậm màu sắc văn hóa thương hồ miền Tây.<br><br>
 
-    <img class="content-body-img" src="./img/chonoi3.png" alt="Chợ nổi Trà Ôn"><br>
+    <img class="content-body-img" src="/img/chonoi3.png" alt="Chợ nổi Trà Ôn"><br>
 
     <b>Nơi giao thoa văn hóa Kinh – Hoa – Khmer</b><br>
 Chợ nổi Trà Ôn không chỉ là nơi buôn bán mà còn là điểm giao lưu văn hóa của nhiều cộng đồng dân cư khác nhau, đặc biệt là người Kinh, Hoa và Khmer. Chính sự giao thoa ấy đã tạo nên nét sinh hoạt độc đáo, từ tiếng nói, món ăn cho đến phong cách mua bán. Tất cả hòa quyện lại tạo nên bầu không khí rất riêng mà khó nơi nào có được.
@@ -277,7 +277,7 @@ Chợ nổi Trà Ôn không chỉ là nơi buôn bán mà còn là điểm giao 
 Một trong những trải nghiệm thú vị nhất khi đến chợ nổi là thưởng thức món ăn ngay trên ghe thuyền giữa không gian sông nước. Nổi tiếng nhất là món bún bò viên Trà Ôn nóng hổi với nước dùng đậm đà, ăn giữa buổi sáng se lạnh trên sông tạo cảm giác cực kỳ đặc biệt.
 Ngoài ra còn có Cá cháy — loại cá đặc sản quý hiếm của vùng nước lợ nơi đây. Cá cháy kho rứa hoặc nấu canh chua là những món ăn được nhiều du khách săn đón bởi hương vị thơm ngon rất riêng và không phải lúc nào cũng có thể thưởng thức.<br><br>
 
-<img class="content-body-img" src="./img/chonoi4.png" alt="Chợ nổi Trà Ôn"><br>
+<img class="content-body-img" src="/img/chonoi4.png" alt="Chợ nổi Trà Ôn"><br>
 
 <b>Khu du lịch sinh thái Chợ nổi Trà Ôn – hơi thở mới cho văn hóa cũ</b><br>
 Để bảo tồn nét đẹp chợ nổi đang dần mai một theo thời gian, địa phương đã phát triển mô hình du lịch sinh thái tại Cồn Long Hưng. Nơi đây mang đến nhiều trải nghiệm dân dã đậm chất miền Tây như chèo SUP, tắm bùn, bắt cá hay đi cầu khỉ.
@@ -289,7 +289,7 @@ Không chỉ đơn thuần là nơi mua bán, Chợ nổi Trà Ôn còn là bi�
     </span>
     `,
 
-    img: "./img/chonoi.png"
+    img: "/img/chonoi.png"
 },
 
 {
@@ -315,7 +315,7 @@ Ngày nay, dù nhiều lò gạch đã ngừng hoạt động, “Vương quốc
     Điểm khiến bất kỳ ai đến đây cũng phải ấn tượng chính là những lò gạch hình tháp tròn cao từ 9 đến 12 mét mọc lên liên tiếp như một “thành phố đỏ” giữa miền sông nước. Từ xa nhìn lại, các lò gạch giống như những kim tự tháp thu nhỏ mang đậm dấu ấn thời gian và lao động của người dân Nam Bộ.
 Mỗi lò được xây dựng bằng hàng trăm nghìn viên gạch thẻ xếp khít với nhau vô cùng chắc chắn. Dù trải qua hàng chục năm nắng mưa, nhiều công trình vẫn giữ nguyên nét bền vững và vẻ đẹp đặc trưng.<br><br>
 
-<img class="content-body-img" src="./img/MangThit2.png" alt="Làng gạch gốm Mang Thít"><br>
+<img class="content-body-img" src="/img/MangThit2.png" alt="Làng gạch gốm Mang Thít"><br>
 
     <b>Sắc đỏ cam tạo nên “vương quốc đỏ” giữa miền Tây</b><br>
     Điều làm nên thương hiệu của Mang Thít chính là gam màu đỏ cam rực rỡ phủ khắp không gian. Từ lò nung, gạch mộc đến các bãi phơi đều mang sắc đỏ đặc trưng nổi bật giữa màu xanh của cây trái và sông nước miền Tây.
@@ -325,7 +325,7 @@ Mỗi lò được xây dựng bằng hàng trăm nghìn viên gạch thẻ xế
     Làng nghề trải dài hàng chục kilomet nhưng đoạn đẹp và nổi bật nhất nằm ven Kênh Thầy Cai. Đây là nơi tập trung mật độ lò gạch dày đặc nhất, tạo nên khung cảnh “trên bến dưới thuyền” đặc trưng của miền Tây xưa.
 Hình ảnh những chiếc ghe chở đầy gạch đỏ bồng bềnh trên mặt nước tái hiện lại không khí giao thương sầm uất của thời kỳ hoàng kim — thời điểm Mang Thít từng được xem là mô hình sản xuất gạch gốm độc đáo hiếm có ở Đông Nam Á.<br><br>
 
-<img class="content-body-img" src="./img/MangThit3.png" alt="Làng gạch gốm Mang Thít"><br>
+<img class="content-body-img" src="/img/MangThit3.png" alt="Làng gạch gốm Mang Thít"><br>
 
     <b>Thiên đường check-in mang vẻ đẹp hoài cổ</b><br>
 Những năm gần đây, Làng gạch gốm Mang Thít trở thành điểm check-in cực kỳ nổi tiếng với giới trẻ và các nhiếp ảnh gia. Những dãy lò gạch cũ phủ rêu xanh xen lẫn sắc đỏ tạo nên background đậm chất nghệ thuật, vừa cổ điển vừa rất điện ảnh.
@@ -335,7 +335,7 @@ Dù đứng giữa con đường nhỏ, ngồi trên ghe hay chụp ảnh lúc h
 Khác với nhiều dòng gốm nổi tiếng ở Bình Dương hay Đồng Nai, gốm Mang Thít nổi bật với dòng gốm đỏ không men được làm từ đất sét địa phương. Những sản phẩm gốm mộc mang vẻ đẹp giản dị nhưng rất gần gũi và đậm chất thủ công truyền thống.
 Du khách đến đây còn có thể ghé thăm các xưởng gốm nghệ thuật để tận mắt quan sát quá trình nhào đất, tạo hình và nung sản phẩm. Mỗi công đoạn đều thể hiện sự khéo léo và kinh nghiệm lâu năm của các nghệ nhân làng nghề.<br><br>
 
-<img class="content-body-img" src="./img/MangThit4.png" alt="Làng gạch gốm Mang Thít"><br>
+<img class="content-body-img" src="/img/MangThit4.png" alt="Làng gạch gốm Mang Thít"><br>
 
     <b>Giá trị văn hóa và ý nghĩa đặc biệt</b><br>
 Không chỉ là làng nghề truyền thống, Làng gạch gốm Mang Thít còn là một di sản văn hóa phản ánh lịch sử phát triển của miền Tây Nam Bộ. Nơi đây lưu giữ dấu ấn lao động, đời sống thương hồ và nghề thủ công từng góp phần làm nên sự phồn thịnh của vùng đất Vĩnh Long.
@@ -344,7 +344,7 @@ Giữa nhịp sống hiện đại, “Vương quốc đỏ” vẫn tồn tại
     </span>
     `,
 
-    img: "./img/MangThit.png"
+    img: "/img/MangThit.png"
 },
 
 {
@@ -370,7 +370,7 @@ Giữa nhịp sống hiện đại, “Vương quốc đỏ” vẫn tồn tại
     Điểm đặc biệt của Somo Farm chính là mô hình du lịch sinh thái kết hợp nông trại hiện đại nhưng vẫn giữ được nét mộc mạc của miền Tây. Không gian nơi đây được bao phủ bởi cây xanh, vườn trái cây và những khu vực canh tác nông nghiệp tạo cảm giác gần gũi với thiên nhiên.
 Khác với nhiều khu du lịch chỉ tập trung check-in, Somo Farm hướng đến trải nghiệm thực tế, giúp du khách vừa thư giãn vừa hiểu thêm về đời sống và văn hóa miền sông nước.<br><br>
 
-<img class="content-body-img" src="./img/Somofarm2.png" alt="Somo Farm Cửu Long"><br>
+<img class="content-body-img" src="/img/Somofarm2.png" alt="Somo Farm Cửu Long"><br>
 
     <b>Thiết kế lấy cảm hứng từ làng gạch Mang Thít</b><br>
     Một điểm gây ấn tượng mạnh với du khách là kiến trúc của khu du lịch mang nét đặc trưng của Làng gạch gốm Mang Thít. Những gam màu đỏ gạch, các công trình mang phong cách lò nung truyền thống cùng chất liệu mộc mạc tạo nên vẻ đẹp vừa hiện đại vừa đậm chất văn hóa địa phương.
@@ -380,7 +380,7 @@ Chính sự kết hợp này đã giúp Somo Farm trở nên khác biệt, vừa
    Đến Somo Farm, du khách có cơ hội tham gia nhiều hoạt động dân dã đậm chất miền Tây như tham quan vườn trái cây, trồng rau, bắt cá hay chăm sóc cây trồng. Những trải nghiệm tưởng chừng đơn giản lại mang đến cảm giác rất thư giãn và thú vị, đặc biệt với những người quen nhịp sống thành phố.
 Đây cũng là dịp để nhiều bạn trẻ hiểu hơn về cuộc sống lao động và văn hóa nông nghiệp của người dân miền Tây Nam Bộ.<br><br>
 
-<img class="content-body-img" src="./img/Somofarm3.png" alt="Somo Farm Cửu Long"><br>
+<img class="content-body-img" src="/img/Somofarm3.png" alt="Somo Farm Cửu Long"><br>
 
     <b>Tự tay làm bánh dân gian và nấu món miền Tây</b><br>
     Không chỉ tham quan, du khách còn có thể trực tiếp tham gia làm các loại bánh dân gian truyền thống hay chế biến món ăn miền Tây cùng người dân địa phương. Từ công đoạn chuẩn bị nguyên liệu đến khi hoàn thành món ăn đều mang lại cảm giác gần gũi và vui vẻ.
@@ -389,7 +389,7 @@ Những món ăn dân dã được làm ngay tại chỗ không chỉ ngon mà c
     <b>Không gian vui chơi ngoài trời xanh mát</b><br>
 Ngoài các hoạt động trải nghiệm nông nghiệp, Somo Farm còn có nhiều hoạt động giải trí ngoài trời như chèo thuyền, đi dạo giữa vườn cây hay tham gia các trò chơi dân gian. Không gian rộng rãi và nhiều cây xanh giúp nơi đây trở thành điểm nghỉ dưỡng lý tưởng cho gia đình, nhóm bạn hoặc những ai muốn tìm nơi thư giãn cuối tuần.<br><br>
 
-<img class="content-body-img" src="./img/Somofarm4.png" alt="Somo Farm Cửu Long"><br>
+<img class="content-body-img" src="/img/Somofarm4.png" alt="Somo Farm Cửu Long"><br>
 
 <b>Giá trị và ý nghĩa của Somo Farm Cửu Long</b><br>
 Không chỉ là một khu du lịch sinh thái đơn thuần, Somo Farm còn góp phần quảng bá văn hóa miền Tây và hình ảnh du lịch của tỉnh Vĩnh Long. Đây là một trong những điểm du lịch chính thức nổi bật của địa phương, kết hợp hài hòa giữa nghỉ dưỡng, trải nghiệm nông nghiệp và bảo tồn giá trị văn hóa truyền thống.
@@ -398,7 +398,7 @@ Chính sự gần gũi với thiên nhiên, không khí yên bình cùng các ho
     </span>
     `,
 
-    img: "./img/Somofarm.png"
+    img: "/img/Somofarm.png"
 },
 
 {
@@ -421,12 +421,12 @@ Chính sự gần gũi với thiên nhiên, không khí yên bình cùng các ho
     <b>Bảo tháp cao gần 45 mét</b><br>
     Một trong những công trình nổi bật nhất tại chùa chính là bảo tháp cao gần 45 mét vươn cao giữa không gian xanh mát. Từ xa, bảo tháp đã trở thành điểm nhận diện đặc biệt của chùa với vẻ đẹp uy nghi và linh thiêng. Đây cũng là nơi nhiều du khách lựa chọn để chiêm ngưỡng toàn cảnh khuôn viên chùa và lưu lại những bức ảnh ấn tượng.<br><br>
 
-    <img class="content-body-img" src="./img/xaloi2.png" alt="Chùa Phật Ngọc Xá Lợi"><br>
+    <img class="content-body-img" src="/img/xaloi2.png" alt="Chùa Phật Ngọc Xá Lợi"><br>
 
     <b>Không gian tâm linh thanh tịnh và bình yên</b><br>
    Bước vào Chùa Phật Ngọc Xá Lợi, nhiều người đều cảm nhận được sự yên bình rất đặc biệt. Không gian nơi đây rộng rãi, thoáng đãng với tiếng chuông chùa vang nhẹ cùng hương trầm dịu thoảng tạo nên cảm giác thư thái và an yên. Chính vì vậy, chùa không chỉ là nơi sinh hoạt tín ngưỡng của người dân địa phương mà còn là điểm hành hương quen thuộc của đông đảo phật tử và du khách gần xa.<br><br>
 
-   <img class="content-body-img" src="./img/xaloi.png" alt="Chùa Phật Ngọc Xá Lợi"><br>
+   <img class="content-body-img" src="/img/xaloi.png" alt="Chùa Phật Ngọc Xá Lợi"><br>
 
     <b>Công trình Phật giáo nổi bật giữa miền Tây</b><br>
     Trong khuôn viên chùa có nhiều công trình tiêu biểu như chánh điện, tượng Quan Thế Âm Bồ Tát cao lớn cùng các khu vực thờ tự được thiết kế công phu. Từng chi tiết kiến trúc đều mang đậm dấu ấn văn hóa Phật giáo Việt Nam, tạo nên vẻ đẹp vừa linh thiêng vừa cổ kính.<br><br
@@ -434,12 +434,12 @@ Chính sự gần gũi với thiên nhiên, không khí yên bình cùng các ho
     <b>Điểm tham quan thu hút vào các dịp lễ, Tết</b><br>
     Vào những dịp lễ lớn hay Tết Nguyên đán, Chùa Phật Ngọc Xá Lợi đón rất đông du khách và phật tử đến tham quan, cầu bình an và chiêm bái. Khung cảnh lúc này vừa nhộn nhịp vừa trang nghiêm, tạo nên nét đẹp văn hóa tâm linh đặc trưng của miền Tây Nam Bộ. <br>
     
-    <img class="content-body-img" src="./img/xaloi4.png" alt="Chùa Phật Ngọc Xá Lợi"><br>
+    <img class="content-body-img" src="/img/xaloi4.png" alt="Chùa Phật Ngọc Xá Lợi"><br>
 
     </span>
     `,
 
-    img: "./img/PhatNgoc.png"
+    img: "/img/PhatNgoc.png"
 },
 
 {
