@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bản đồ du lịch Vĩnh Long</title>
+    
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="map"></div>
+
+    <div id="detail-panel" class="hidden">
+        
+        <div id="sticker-container"></div>
+
+        <button id="close-btn">← Quay lại bản đồ</button>
+        
+        <div id="content">
+            
+            <div class="hero-section">
+                <div class="hero-overlay"></div>
+                <img id="hero-img" src="" alt="Ảnh bìa địa điểm">
+                
+                <div class="hero-text">
+                    <span class="hero-sub">KHÁM PHÁ VĨNH LONG</span>
+                    <h1 id="title">Tên địa điểm</h1>
+                    <p class="hero-slogan"><i>Bắt đầu chuyến đi của bạn...</i></p>
+                </div>
+            </div>
+
+            <div class="article-body">
+                <p id="description">Nội dung chi tiết sẽ hiện ở đây...</p> 
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+<div id="sticker-container"></div>
+
+<div id="intro-screen">
+    <div class="intro-content">
+        <h1>BẮT ĐẦU HÀNH TRÌNH</h1>
+        <p>Khám phá Vĩnh Long cùng Nhóm 4 11A3</p>
+        <div class="loader"></div>
+    </div>
+</div>
+</body>
+</html>
